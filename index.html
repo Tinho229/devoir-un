@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/index.css">
+    <title>Gestionnaire de tâches </title>
+</head>
+<body>
+    <main>
+        <h1>Gestionnaire de tâches</h1>
+        <form>
+
+            <div>
+                <label for="task-name">Entrez le nom de la tâche : </label>
+            <input type="text" id="task-name" placeholder=" Nom de la tâche"/>
+            </div>
+            <div>
+                <select>
+                    <option value="Haute" >
+                        Haute 
+                    </option>
+                    <option value="Moyenne"   >
+                        Moyenne
+                    </option>
+                    <option value="Basse">
+                        Basse
+                    </option>
+                </select>
+                <button  class="add-btn-task" type="submit">Ajouter</button>
+            </div>
+            
+        </form>
+        <section>
+            <h2>Liste des tâches </h2>
+
+            <table>
+                <tr>
+                    <th>Nom de la tâches </th>
+                    <th>Description </th>
+                    <th>Date Création </th>
+                    <th>Status: Terminé </th>
+                    <th>Status: Supprimer </th>
+                </tr>
+
+                <tbody>
+
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>
